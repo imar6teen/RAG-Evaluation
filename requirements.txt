@@ -1,0 +1,19 @@
+# Install faiss-gpu instead if you have CUDA; faiss-cpu is the portable default.
+faiss-cpu>=1.8.0
+sentence-transformers>=3.0.0
+# Upgrade if `AutoModelForMultimodalLM` is unavailable in your installed version.
+transformers>=4.56.0
+torch>=2.2.0
+accelerate>=0.30.0
+bitsandbytes>=0.43.0
+langchain-text-splitters>=0.3.0
+bm25s[full]>=0.2.0
+PyStemmer>=2.2.0
+kagglehub>=0.3.0
+pandas>=2.0.0
+numpy>=1.26.0
+scikit-learn>=1.4.0
+pydantic>=2.0.0
+rouge-score>=0.1.2
+tqdm>=4.66.0
+jupyterlab>=4.0.0
