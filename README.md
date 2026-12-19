@@ -209,6 +209,7 @@ Generated files:
 - **Make the sweep cheaper** — reduce `CHUNK_SIZES`, `CHUNK_OVERLAPS`, `RAG_STRATEGIES` or `TOP_KS` in the comparison cell. Every configuration re-chunks and re-embeds the corpus.
 - **Change retrieval depth for generation** — `ANSWER_TOP_K` in the answer notebook (defaults to `10`; lower to `5`–`7` if too many noisy chunks are retrieved).
 - **Use a separate judge** — replace the judge calls with a separate larger instruction model or a hosted API model to avoid self-judging bias. Judge quality drives faithfulness and correctness scores.
+- **Offload metric boilerplate with Ragas** — these notebooks implement retrieval metrics, judge prompts and JSON parsing from scratch for transparency; for production or larger evaluation suites, consider using a dedicated framework such as [Ragas](https://docs.ragas.io/) to handle faithfulness, answer correctness, context recall/precision and related metrics out of the box.
 
 ---
 
